@@ -1,3 +1,4 @@
 LibreOffice
 Moodle
 Nextcloud
+ Odoo
