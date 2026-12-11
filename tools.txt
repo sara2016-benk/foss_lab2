@@ -1,0 +1,3 @@
+LibreOffice
+Moodle
+Nextcloud
